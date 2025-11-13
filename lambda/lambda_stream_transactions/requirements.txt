@@ -1,0 +1,3 @@
+aws_kinesis_agg
+amazon.ion==0.9.3
+jsonconversion

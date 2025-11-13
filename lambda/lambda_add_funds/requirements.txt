@@ -1,0 +1,3 @@
+pyqldb
+aws-xray-sdk
+amazon.ion==0.9.3
